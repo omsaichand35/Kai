@@ -1,0 +1,141 @@
+{
+  "brief": {"title": "Millbrook Farm", "size": [45, 18, 45], "parts": [{"id": "meadow", "goal": "meadow"}, {"id": "paths", "goal": "paths"}, {"id": "farmhouse", "goal": "farmhouse"}, {"id": "porch", "goal": "porch"}, {"id": "roof", "goal": "roof"}, {"id": "chimney", "goal": "chimney"}, {"id": "barn", "goal": "barn"}, {"id": "windmill", "goal": "windmill"}, {"id": "pens", "goal": "pens"}, {"id": "fields", "goal": "fields"}, {"id": "irrigation", "goal": "irrigation"}, {"id": "lights", "goal": "lights"}]},
+  "map": {
+    "meadow": [
+      ["box", "moss_block", 0, 0, 0, 44, 0, 44]
+    ],
+    "paths": [
+      ["box", "stone_bricks", 21, 0, 17, 23, 0, 44],
+      ["box", "stone_bricks", 5, 0, 19, 38, 0, 20],
+      ["box", "cobblestone", 5, 0, 14, 7, 0, 18, 2, 31, 0, 0],
+      ["box", "cobblestone", 1, 0, 30, 43, 0, 30]
+    ],
+    "farmhouse": [
+      ["walls", "oak_planks", 15, 1, 4, 29, 9, 16],
+      ["box", "oak_planks", 15, 5, 4, 29, 5, 16],
+      ["box", "oak_log", 15, 1, 4, 15, 9, 4, 2, 14, 0, 0],
+      ["box", "oak_log", 15, 1, 16, 15, 9, 16, 2, 14, 0, 0],
+      ["box", "glass", 17, 2, 4, 19, 3, 4, 2, 8, 0, 0],
+      ["box", "glass", 17, 2, 16, 19, 3, 16, 2, 8, 0, 0],
+      ["box", "glass", 15, 2, 6, 15, 3, 8, 2, 0, 0, 6],
+      ["box", "glass", 29, 2, 6, 29, 3, 8, 2, 0, 0, 6],
+      ["box", "glass", 17, 6, 4, 19, 7, 4, 2, 8, 0, 0],
+      ["box", "glass", 17, 6, 16, 19, 7, 16, 2, 8, 0, 0],
+      ["box", "glass", 15, 6, 6, 15, 7, 8, 2, 0, 0, 6],
+      ["box", "glass", 29, 6, 6, 29, 7, 8, 2, 0, 0, 6],
+      ["box", "air", 21, 1, 16, 23, 3, 16],
+      ["box", "oak_planks", 16, 1, 10, 17, 1, 10, 5, 0, 1, -1],
+      ["box", "air", 16, 5, 7, 17, 5, 9],
+      ["box", "crafting_table", 28, 1, 5, 28, 1, 5],
+      ["box", "furnace", 28, 1, 6, 28, 1, 6],
+      ["box", "bookshelf", 28, 6, 10, 28, 7, 12],
+      ["box", "sea_lantern", 22, 4, 10, 22, 4, 10, 2, 0, 5, 0]
+    ],
+    "porch": [
+      ["box", "spruce_planks", 13, 0, 2, 31, 0, 3],
+      ["box", "spruce_planks", 13, 0, 17, 31, 0, 18],
+      ["box", "spruce_planks", 13, 0, 4, 14, 0, 16],
+      ["box", "spruce_planks", 30, 0, 4, 31, 0, 16],
+      ["box", "spruce_planks", 13, 5, 2, 31, 5, 3],
+      ["box", "spruce_planks", 13, 5, 17, 31, 5, 18],
+      ["box", "spruce_planks", 13, 5, 4, 14, 5, 16],
+      ["box", "spruce_planks", 30, 5, 4, 31, 5, 16],
+      ["box", "oak_log", 13, 1, 2, 13, 4, 2, 4, 6, 0, 0],
+      ["box", "oak_log", 13, 1, 18, 13, 4, 18, 4, 6, 0, 0],
+      ["box", "oak_log", 13, 1, 10, 13, 4, 10],
+      ["box", "oak_log", 31, 1, 10, 31, 4, 10]
+    ],
+    "roof": [
+      ["walls", "oak_planks", 15, 10, 4, 29, 10, 16],
+      ["box", "dark_oak_planks", 15, 10, 3, 15, 10, 17],
+      ["box", "dark_oak_planks", 29, 10, 3, 29, 10, 17],
+      ["walls", "oak_planks", 16, 11, 4, 28, 11, 16],
+      ["box", "dark_oak_planks", 16, 11, 3, 16, 11, 17],
+      ["box", "dark_oak_planks", 28, 11, 3, 28, 11, 17],
+      ["walls", "oak_planks", 17, 12, 4, 27, 12, 16],
+      ["box", "dark_oak_planks", 17, 12, 3, 17, 12, 17],
+      ["box", "dark_oak_planks", 27, 12, 3, 27, 12, 17],
+      ["walls", "oak_planks", 18, 13, 4, 26, 13, 16],
+      ["box", "dark_oak_planks", 18, 13, 3, 18, 13, 17],
+      ["box", "dark_oak_planks", 26, 13, 3, 26, 13, 17],
+      ["walls", "oak_planks", 19, 14, 4, 25, 14, 16],
+      ["box", "dark_oak_planks", 19, 14, 3, 19, 14, 17],
+      ["box", "dark_oak_planks", 25, 14, 3, 25, 14, 17],
+      ["walls", "oak_planks", 20, 15, 4, 24, 15, 16],
+      ["box", "dark_oak_planks", 20, 15, 3, 20, 15, 17],
+      ["box", "dark_oak_planks", 24, 15, 3, 24, 15, 17],
+      ["walls", "oak_planks", 21, 16, 4, 23, 16, 16],
+      ["box", "dark_oak_planks", 21, 16, 3, 21, 16, 17],
+      ["box", "dark_oak_planks", 23, 16, 3, 23, 16, 17],
+      ["box", "dark_oak_planks", 22, 17, 3, 22, 17, 17],
+      ["box", "glass", 21, 11, 16, 23, 12, 16]
+    ],
+    "chimney": [
+      ["box", "bricks", 25, 10, 7, 26, 16, 8],
+      ["box", "stone_bricks", 25, 17, 7, 26, 17, 8]
+    ],
+    "barn": [
+      ["walls", "red_terracotta", 1, 1, 3, 11, 6, 14],
+      ["box", "air", 5, 1, 14, 7, 4, 14],
+      ["box", "oak_log", 1, 1, 14, 1, 6, 14, 2, 10, 0, 0],
+      ["box", "hay_block", 2, 1, 4, 4, 3, 7],
+      ["box", "barrel", 10, 1, 5, 10, 2, 11],
+      ["box", "sea_lantern", 6, 5, 14, 6, 5, 14],
+      ["walls", "red_terracotta", 1, 7, 3, 11, 7, 14],
+      ["box", "spruce_planks", 1, 7, 2, 1, 7, 15],
+      ["box", "spruce_planks", 11, 7, 2, 11, 7, 15],
+      ["walls", "red_terracotta", 2, 8, 3, 10, 8, 14],
+      ["box", "spruce_planks", 2, 8, 2, 2, 8, 15],
+      ["box", "spruce_planks", 10, 8, 2, 10, 8, 15],
+      ["walls", "red_terracotta", 3, 9, 3, 9, 9, 14],
+      ["box", "spruce_planks", 3, 9, 2, 3, 9, 15],
+      ["box", "spruce_planks", 9, 9, 2, 9, 9, 15],
+      ["walls", "red_terracotta", 4, 10, 3, 8, 10, 14],
+      ["box", "spruce_planks", 4, 10, 2, 4, 10, 15],
+      ["box", "spruce_planks", 8, 10, 2, 8, 10, 15],
+      ["walls", "red_terracotta", 5, 11, 3, 7, 11, 14],
+      ["box", "spruce_planks", 5, 11, 2, 5, 11, 15],
+      ["box", "spruce_planks", 7, 11, 2, 7, 11, 15],
+      ["box", "spruce_planks", 6, 12, 2, 6, 12, 15]
+    ],
+    "windmill": [
+      ["ring", "stone_bricks", 34, 1, 5, 40, 4, 11],
+      ["ring", "white_terracotta", 34, 5, 5, 40, 12, 11],
+      ["cone", "spruce_planks", 33, 13, 4, 41, 17, 12],
+      ["box", "air", 37, 1, 11, 37, 3, 11],
+      ["box", "oak_log", 37, 10, 11, 37, 10, 14],
+      ["line", "dark_oak_planks", 37, 10, 13, 42, 15, 13],
+      ["line", "white_wool", 40, 12, 13, 43, 15, 13],
+      ["line", "dark_oak_planks", 37, 10, 13, 32, 15, 13],
+      ["line", "white_wool", 36, 12, 13, 33, 15, 13],
+      ["line", "dark_oak_planks", 37, 10, 13, 42, 5, 13],
+      ["line", "white_wool", 38, 8, 13, 41, 5, 13],
+      ["line", "dark_oak_planks", 37, 10, 13, 32, 5, 13],
+      ["line", "white_wool", 34, 8, 13, 31, 5, 13]
+    ],
+    "pens": [
+      ["walls", "oak_fence", 1, 1, 22, 12, 1, 28, 2, 31, 0, 0],
+      ["box", "hay_block", 2, 1, 23, 3, 1, 24, 2, 31, 0, 0]
+    ],
+    "fields": [
+      ["box", "dirt", 1, 0, 32, 20, 0, 43],
+      ["box", "hay_block", 1, 1, 32, 20, 1, 43],
+      ["box", "air", 3, 1, 32, 3, 1, 43, 4, 5, 0, 0],
+      ["box", "hay_block", 14, 1, 22, 19, 1, 28],
+      ["box", "dirt", 24, 0, 32, 43, 0, 43],
+      ["box", "hay_block", 24, 1, 32, 43, 1, 43],
+      ["box", "air", 26, 1, 32, 26, 1, 43, 4, 5, 0, 0],
+      ["box", "hay_block", 25, 1, 22, 30, 1, 28]
+    ],
+    "irrigation": [
+      ["box", "blue_stained_glass", 3, 0, 32, 3, 0, 43, 4, 5, 0, 0],
+      ["box", "blue_stained_glass", 26, 0, 32, 26, 0, 43, 4, 5, 0, 0]
+    ],
+    "lights": [
+      ["box", "oak_fence", 20, 1, 21, 20, 2, 21, 4, 0, 0, 7],
+      ["box", "shroomlight", 20, 3, 21, 20, 3, 21, 4, 0, 0, 7],
+      ["box", "oak_fence", 24, 1, 21, 24, 2, 21, 4, 0, 0, 7],
+      ["box", "shroomlight", 24, 3, 21, 24, 3, 21, 4, 0, 0, 7]
+    ]
+  }
+}

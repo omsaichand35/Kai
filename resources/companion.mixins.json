@@ -1,0 +1,6 @@
+{
+  "required": true, "package": "companion.mixin",
+  "client": ["ChatHook", "KaiDispatchHook", "KaiModelHook"], "mixins": ["ItemTarget", "EventHook", "ServerHook", "CommandHook", "VillagerHook", "LivingEntityHook", "TargetGoalHook", "SlimeHook", "ZombieHook"],
+  "injectors": {"defaultRequire": 1}
+}
+
