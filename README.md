@@ -20,7 +20,7 @@ Works **offline** with local rules for core commands, or **online** with [NVIDIA
 
 ### 1. Build the JAR (or use a prebuilt release JAR)
 
-From this directory in PowerShell (defaults assume the `iris-fabric-loader-0.20.1-26.1.2` profile and JDK 27 path — override as needed):
+**Windows (PowerShell):**
 
 ```powershell
 ./build.ps1
@@ -28,13 +28,27 @@ From this directory in PowerShell (defaults assume the `iris-fabric-loader-0.20.
 ./build.ps1 -Profile "fabric-loader-0.20.1-26.1.2" -GameDir "$env:APPDATA\.minecraft" -Jdk "C:\Program Files\Java\jdk-25"
 ```
 
-This compiles `src/*.java`, runs the offline test suite (`tests/Checks.java`), and outputs `build/companion-nim.jar`.
+**macOS / Linux (Bash):**
+
+Requires `python3` and JDK 25+ (macOS auto-detects via `/usr/libexec/java_home`).
+
+```bash
+chmod +x ./build.sh
+./build.sh
+# Or specify your own profile / game directory / JDK:
+./build.sh --profile "fabric-loader-0.20.1-26.1.2" --game-dir "$HOME/Library/Application Support/minecraft" --jdk "$JAVA_HOME"
+```
+
+Both scripts compile `src/*.java`, run the offline test suite (`tests/Checks.java`), and output `build/companion-nim.jar`.
 
 ### 2. Install into Minecraft
 
 1. Close Minecraft.
-2. Copy `build/companion-nim.jar` into your active Fabric `mods` folder (typically `%APPDATA%\.minecraft\mods`).
-   > **Note for Iris launcher profiles:** If your profile sets `-Dfabric.modsFolder=...` (for example `%APPDATA%\.minecraft\iris-reserved\26.1.2`), place the JAR in that overridden folder instead of the default `mods` folder.
+2. Copy `build/companion-nim.jar` into your active Fabric `mods` folder:
+   - **Windows:** `%APPDATA%\.minecraft\mods`
+   - **macOS:** `~/Library/Application Support/minecraft/mods`
+   - **Linux:** `~/.minecraft/mods`
+   > **Note for Iris launcher profiles:** If your profile sets `-Dfabric.modsFolder=...` (for example `%APPDATA%\.minecraft\iris-reserved\26.1.2` on Windows), place the JAR in that overridden folder instead of the default `mods` folder.
 3. Launch your Fabric `26.1.2` profile and open a **disposable test world** first.
 4. Stand on open ground with a couple of clear blocks beside you. Kai spawns automatically and tracks his UUID in `<world>/kai.uuid` (saved per world).
 
@@ -45,6 +59,7 @@ This compiles `src/*.java`, runs the offline test suite (`tests/Checks.java`), a
 Offline commands work without an API key. To enable natural-language chat, autonomous NIM planning, and custom prompt-driven 3D builds:
 
 1. Set the `NVIDIA_API_KEY` environment variable in your OS / launcher environment. **Do not** commit keys to files or paste them into game chat.
+   - On **macOS**, GUI launchers don't always inherit `~/.zshrc`. Launch the Minecraft launcher from a terminal with `export NVIDIA_API_KEY=...`, set it in your launcher's environment settings, or run `launchctl setenv NVIDIA_API_KEY "..."` and restart the launcher.
 2. Restart your Minecraft launcher so the game process inherits `NVIDIA_API_KEY`.
 3. Verify inside Minecraft with `/kai status` — it reports whether a key is detected and which model is active.
 
@@ -176,7 +191,7 @@ Bumps version metadata, rebuilds, and archives `companion-nim.jar` + `source.zip
 | `src/` | Mod source (`Kai`, `Speech`, `Order`, `Nim`, `Architect`, `VoxelPlan`, `MappedBuild`, `Builder`, `Autonomy`, `DecisionLoop`, `Expedition`, `Planner`, `Survey`, `Survival`, `MobTactics`, `Atlas`, `Backpack`, `Conversation`, mixins, and renderer) |
 | `resources/` | `fabric.mod.json`, `companion.mixins.json`, `kai-farm.json`, and Kai skin texture (`kai.png`) |
 | `tests/` | `Checks.java`, `MindChecks.java`, `WorldChecks.java`, `ArchitectLive.java`, and `KaiPreview.java` |
-| `build.ps1` / `test-world.ps1` / `release.ps1` | Compile, test, and package scripts |
+| `build.ps1` / `build.sh` / `test-world.ps1` / `release.ps1` | Compile, test, and package scripts (`build.sh` for macOS/Linux) |
 | `CHANGELOG.md` | Version-by-version release notes and known limits |
 
 ---
